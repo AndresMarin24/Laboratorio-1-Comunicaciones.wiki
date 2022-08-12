@@ -78,7 +78,9 @@ El siguiente sensor a comunicar es de tipo óptico llamado Sharp, estos sensores
 
 Toma de datos Sharp.
 
-![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%208.png)
+![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen15.png)
+
+![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen16.png)
 
 Caracterización Sharp.
 
@@ -92,7 +94,9 @@ Por último se emplea un sensor  de tipo potencia y resistivo denominado potenci
 
 Implementación física del sensor de rotación.
 
-![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%2010.png)
+![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen17.png)
+
+![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen18.png)
 
 Caracterización Potenciómetro.
 
