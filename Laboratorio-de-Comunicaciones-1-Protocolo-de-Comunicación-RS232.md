@@ -72,10 +72,12 @@ prom1=voltA+prom1;
 El siguiente sensor a comunicar es de tipo óptico llamado Sharp, estos sensores por lo general varían sus características independiente del fabricante, por lo que es necesario encontrar la ecuación que los representa, para ello se tabulan datos de voltaje con respecto a diferentes distancias y mediante regresión lineal se encuentra su ecuación característica, como se presenta a continuación.
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%207.png)
+
 Toma de datos Sharp.
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%208.png)
-Caracterizacion Sharp.
+
+Caracterización Sharp.
 
 El código con la ecuación característica del sensor es el siguiente.
 
@@ -84,9 +86,11 @@ distancia=28.561*pow(prom2,-1.261);
 Por último se emplea un sensor  de tipo potencia y resistivo denominado potenciómetro, este sensor  mediante un divisor resistivo entrega una variación de voltaje y al ser de tipo rotacional es posible utilizarlo como un sensor de grados, el rango de empleo para este sensor será de 0° a 180°, donde para su caracterización se implementa un transportador con el fin de tener  una visualización más clara de los datos y para el equivalente de voltaje a grados se puede emplear dos métodos, el primero es por regla de tres y el segundo por regresión lineal, en este caso se aplica regresión como se muestra en la siguiente figura junto a su implementación física.
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%209.png)
+
 Implementación física del sensor de rotación.
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%2010.png)
+
 Caracterización Potenciómetro.
 
 El código del potenciómetro con la ecuación generada en la regresión se presenta a continuación.
@@ -97,6 +101,7 @@ grad=84.865*voltC-56.534;
 La implementación física del circuito se puede ver en la figura a continuación.
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%2011.png)
+
 Implementación física del circuito.
 
 Posterior a la implementación de los sensores se configura el ADC del microcontrolador a 10 bits y una comunicación serial USART de 9600 Baudios, esta comunicación es transmitida mediante un módulo de comunicación serial CP2102.
