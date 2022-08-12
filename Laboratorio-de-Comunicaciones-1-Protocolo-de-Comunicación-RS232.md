@@ -113,6 +113,7 @@ Para la entrega y visualización de datos se realiza una interfaz gráfica en Ap
 En la siguiente imagen se presenta la interfaz desarrollada con la descripción de cada una de sus partes.
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%2012.png)
+
 Interfaz gráfica.
 
 # Conclusiones
