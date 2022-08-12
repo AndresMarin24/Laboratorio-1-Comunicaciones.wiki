@@ -130,17 +130,28 @@ Con el desarrollo de la interfaz creada en Java, es de resaltar que no es posibl
 # Bibliografía
 
 [1] ST Microelectronics Inc., “STM32F765xx, STM32F767xx Datasheet,” no. May, 2017, [Online]. Available: https://pdf1.alldatasheet.com/datasheet-pdf/view/933989/STMICROELECTRONICS/STM32F767ZI.html.
+
 [2] Naylamp Mechatronics, “Sensor de Temperatura Analógico LM35” https://naylampmechatronics.com/sensores-temperatura-y-humedad/234-sensor-de-temperatura-analogico-lm35.html#:~:text=LM35%20es%20un%20sensor%20de,una%20precisi%C3%B3n%20de%200.5%C2%BAC.
+
 [3] Antony Garcia Gonzalez.  ¿Qué es y cómo funciona un potenciómetro? 2016.
 http://panamahitek.com/que-es-y-como-funciona-un-potenciometro/
+
 [4] SHARP. “GP2Y0A21YK0F” https://global.sharp/products/device/lineup/data/pdf/datasheet/gp2y0a21yk_e.pdf
+
 [5] Silicon Labs “SINGLE-CHIP USB-TO-UART BRIDGE” https://www.sparkfun.com/datasheets/IC/cp2102.pdf
+
 [6] "Señal Analogica". Wikia Informatica y Computacion. [https://informatica-computacion.fandom.com/es/wiki/Señal_Analogica](https://informatica-computacion.fandom.com/es/wiki/Se%C3%B1al_Analogica)
+
 [7] Equipo de expertos en ciencia y tecnología. "Diferencias entre señal analógica y digital". VIU. https://www.universidadviu.com/int/actualidad/nuestros-expertos/diferencias-entre-senal-analogica-y-digital
+
 [8]::DIE:: Departamento de ingenieria en comunicación. "Señales continuas, discretas y digitales". Portal de recursos ::DIE::. https://uapa.cuaieed.unam.mx/sites/default/files/minisite/static/f7ca9e2a-30de-4211-a98d-43df5025d462/Sistemas_senales/index.html
+
 [9]Electrotec. "ADC - Convertidores analógicos a digitales". Electrotec. https://electrotec.pe/blog/adc
+
 [10] "Sistemas de Comunicación". IU Webmaster redirect. http://tesis.uson.mx/digital/tesis/docs/22070/Capitulo2.pdf
+
 [11] J. Yang. "El protocolo RS-232". SZ Tenveo Video Technology Co.,Ltd. https://www.tenveo-video-conference-es.com/info/how-rs232-serial-communication-works-33863320.html
+
 [12] "Comunicaciones digitales: Protocolos Seriales (uC)". TecNM Campus Querétaro – Ciencia y Tecnología. http://www.itq.edu.mx/carreras/IngElectronica/archivos_contenido/Apuntes%20de%20materias/ETD1022_Microcontroladores/4_SerialCom.pdf
 
 
