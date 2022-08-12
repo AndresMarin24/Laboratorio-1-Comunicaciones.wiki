@@ -49,9 +49,12 @@ El módulo CP2102 se alimenta con 5V de la tarjeta STM. El pin de Tx del módulo
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%205.png)
 
-* **Protocolo RS232:** Es una norma que rige los métodos para el uso de comunicación serial y consiste en el envío de datos de un bit a la vez a través de una única línea de comunicaciones.
+* **Protocolo RS232:**Es una norma que rige los métodos para el uso de comunicación serial y consiste en el envío de datos de un bit a la vez a través de una única línea de comunicaciones.
 
-Dicho protocolo funciona para la comunicación de dispositivos a larga distancia en configuración de serie puesto que presenta la transmisión de datos a través de líneas telefónicas en un solo cable, mientras que a cortas distancias se pueden utilizar configuraciones en paralelo que aumenta la velocidad de transmisión pero asimismo aumenta el número de cables físicos puesto que es necesario un cable por bit.[11] 
+Dicho protocolo funciona para la comunicación de dispositivos a larga distancia en configuración de serie puesto que presenta la transmisión de datos a través de líneas telefónicas en un solo cable lo que permite una comunicación más resistente al ruido de línea. Por otra parte, a cortas distancias se pueden utilizar configuraciones en paralelo que aumenta la velocidad de transmisión, la cual puede ir de 110 a 230400, pero asimismo aumenta el número de cables físicos puesto que es necesario un cable por bit. [11]
+
+Una característica importante en esta conexión  permite un rango de voltaje de aproximadamente -25V a +25V, no obstante, los rangos de voltaje al enviar y recibir son un poco distintos. Al momento de enviar información se dice que el estado binario 0 es representado por un voltaje de +5 a +15V mientras que un estado binario 1 se representa con -5 a -15V. Sin embargo, al momento de recibir datos el estado binario 0 se encuentra entre el rango de voltaje +3 a +13V y el estado binario 1 está entre -3 a -13V.
+ 
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%206.png)
 
