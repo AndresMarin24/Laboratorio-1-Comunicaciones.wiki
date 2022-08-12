@@ -49,7 +49,7 @@ El módulo CP2102 se alimenta con 5V de la tarjeta STM. El pin de Tx del módulo
 
 ![](https://github.com/AndresMarin24/Laboratorio-1-Comunicaciones/blob/main/wiki_Imagenes/Imagen%205.png)
 
-* **Protocolo RS232:** Es una norma que rige los métodos para el uso de comunicación seria y consiste en el envío de datos de un bit a la vez a través de una única línea de comunicaciones.
+* **Protocolo RS232:** Es una norma que rige los métodos para el uso de comunicación serial y consiste en el envío de datos de un bit a la vez a través de una única línea de comunicaciones.
 
 Dicho protocolo funciona para la comunicación de dispositivos a larga distancia en configuración de serie puesto que presenta la transmisión de datos a través de líneas telefónicas en un solo cable, mientras que a cortas distancias se pueden utilizar configuraciones en paralelo que aumenta la velocidad de transmisión pero asimismo aumenta el número de cables físicos puesto que es necesario un cable por bit.[11] 
 
